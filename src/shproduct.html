@@ -1,238 +1,252 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
     <title>Web Bán Hàng Onl</title>
-    <link rel="stylesheet" href="./style.css">
-</head>
-<body>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
     <section id="header">
-        <a href="#"><img src="/src/img (2)/logo.png" class="logo"></a>
-        <div>
-            <ul id="navbar">
-                <li><a href="index.html">Home</a></li>
-                <li><a class="active" href="shop.html">Shop</a></li>
-                <li><a href="blog.html">Blog</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="contact.html">Contact</a></li>
-                <li id="lg-bag">
-                    <a href="cart.html">
-                        <i class="fa-solid fa-cart-shopping"></i>
-                    </a>
-                </li>
-                <a href="#" id="close"><i class="fa-solid fa-xmark"></i></a>
-            </ul>
-        </div>
-        <div id="mobile">
-            <a href="cart.html"><i class="fa-soplid fa-cart-shopping"></i></a>
-            <i id="bar" class="fas fa-outdent"></i>
-        </div>
+      <a href="#"><img src="/src/img (2)/logo.png" class="logo" /></a>
+      <div>
+        <ul id="navbar">
+          <li><a href="index.html">Home</a></li>
+          <li><a class="active" href="shop.html">Shop</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li id="lg-bag">
+            <a href="cart.html">
+              <i class="fa-solid fa-cart-shopping"></i>
+            </a>
+          </li>
+          <a href="#" id="close"><i class="fa-solid fa-xmark"></i></a>
+        </ul>
+      </div>
+      <div id="mobile">
+        <a href="cart.html"><i class="fa-soplid fa-cart-shopping"></i></a>
+        <i id="bar" class="fas fa-outdent"></i>
+      </div>
     </section>
-        <!-- Product Chi tiết (Details) -->
+    <!-- Product Chi tiết (Details) -->
 
-        <section id="prodetails" class="section-p1">
-            <div class="single-pro-img">
-                <img src="/src/img (2)/products/f1.jpg" width="100%" id="MainImg">
-                <div class="small-img-group">
-                    <div class="small-img-col">
-                        <img src="/src/img (2)/products/f1.jpg" width="100%" class="small-img">
-                    </div>
+    <section id="prodetails" class="section-p1">
+      <div class="single-pro-img">
+        <img src="/src/img (2)/products/f1.jpg" width="100%" id="MainImg" />
+        <div class="small-img-group">
+          <div class="small-img-col">
+            <img
+              src="/src/img (2)/products/f1.jpg"
+              width="100%"
+              class="small-img"
+            />
+          </div>
 
-                    <div class="small-img-col">
-                        <img src="/src/img (2)/products/f2.jpg" width="100%" class="small-img">
-                    </div>
+          <div class="small-img-col">
+            <img
+              src="/src/img (2)/products/f2.jpg"
+              width="100%"
+              class="small-img"
+            />
+          </div>
 
-                    <div class="small-img-col">
-                        <img src="/src/img (2)/products/f3.jpg" width="100%" class="small-img">
-                    </div>
+          <div class="small-img-col">
+            <img
+              src="/src/img (2)/products/f3.jpg"
+              width="100%"
+              class="small-img"
+            />
+          </div>
 
-                    <div class="small-img-col">
-                        <img src="/src/img (2)/products/f4.jpg" width="100%" class="small-img">
-                    </div>
-                </div>
+          <div class="small-img-col">
+            <img
+              src="/src/img (2)/products/f4.jpg"
+              width="100%"
+              class="small-img"
+            />
+          </div>
+        </div>
+      </div>
+
+      <div class="single-pro-details">
+        <h6>Hom / T-Shirt</h6>
+        <h4>Thời Trang Nam Áo Thun</h4>
+        <h2>$199</h2>
+        <select>
+          <option>Chọn Kích Cỡ</option>
+          <option>XL</option>
+          <option>XLL</option>
+          <option>L</option>
+          <option>M</option>
+        </select>
+
+        <input type="number" value="1" />
+        <button class="normal">Thêm Vào Giỏ Hàng</button>
+        <h4>Thông Tin chi Tiết Sản Phẩm</h4>
+        <span>Chất Liệu Thoáng Mát Vải Mềm Mại</span>
+      </div>
+    </section>
+
+    <!-- New Product [sản phẩm] -->
+    <section id="product1" class="section-p1">
+      <h2>Hàng Mới Về</h2>
+      <p>Bộ Sưu Tập Mùa Hè Thiết Kế Hiện Đại</p>
+
+      <div class="pro-container">
+        <div class="pro">
+          <img src="/src/img (2)/products/f5.jpg" alt="" />
+          <div class="des">
+            <span>Adidas</span>
+            <h5>Cartoon Astronaut T-Shirts</h5>
+            <div class="star">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
             </div>
+            <h4>$78</h4>
+          </div>
+          <a href="#"><i class="fa-solid fa-cart-plus cart"></i></a>
+        </div>
 
-            <div class="single-pro-details">
-                <h6>Hom / T-Shirt</h6>
-                <h4>Thời Trang Nam Áo Thun</h4>
-                <h2>$199</h2>
-                <select>
-                    <option>Chọn Kích Cỡ</option>
-                    <option>XL</option>
-                    <option>XLL</option>
-                    <option>L</option>
-                    <option>M</option>
-                </select>
-
-                <input type="number" value="1">
-                <button class="normal">Thêm Vào Giỏ Hàng</button>
-                <h4>Thông Tin chi Tiết Sản Phẩm</h4>
-                <span>Chất Liệu Thoáng Mát Vải Mềm Mại</span>
+        <div class="pro">
+          <img src="/src/img (2)/products/f6.jpg" alt="" />
+          <div class="des">
+            <span>Adidas</span>
+            <h5>Cartoon Astronaut T-Shirts</h5>
+            <div class="star">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
             </div>
-        </section>
+            <h4>$78</h4>
+          </div>
+          <a href="#"><i class="fa-solid fa-cart-plus cart"></i></a>
+        </div>
 
-        <!-- New Product [sản phẩm] -->
-      <section id="product1" class="section-p1">
-   <h2>Hàng Mới Về</h2>
-   <p>Bộ Sưu Tập Mùa Hè Thiết Kế Hiện Đại</p>
-
-   <div class="pro-container">
-       <div class="pro">
-           <img src="/src/img (2)/products/f5.jpg" alt="">
-           <div class="des">
-               <span>Adidas</span>
-               <h5>Cartoon Astronaut T-Shirts</h5>
-               <div class="star">
-                   <i class="fas fa-star"></i><i class="fas fa-star"></i>
-                   <i class="fas fa-star"></i><i class="fas fa-star"></i>
-                   <i class="fas fa-star"></i>
-               </div>
-               <h4>$78</h4>
-           </div>
-           <a href="#"><i class="fa-solid fa-cart-plus cart"></i></a>
-       </div>
-
-       <div class="pro">
-           <img src="/src/img (2)/products/f6.jpg" alt="">
-           <div class="des">
-               <span>Adidas</span>
-               <h5>Cartoon Astronaut T-Shirts</h5>
-               <div class="star">
-                   <i class="fas fa-star"></i><i class="fas fa-star"></i>
-                   <i class="fas fa-star"></i><i class="fas fa-star"></i>
-                   <i class="fas fa-star"></i>
-               </div>
-               <h4>$78</h4>
-           </div>
-           <a href="#"><i class="fa-solid fa-cart-plus cart"></i></a>
-       </div>
-
-       <div class="pro">
-           <img src="/src/img (2)/products/f7.jpg" alt="">
-           <div class="des">
-               <span>Adidas</span>
-               <h5>Cartoon Astronaut T-Shirts</h5>
-               <div class="star">
-                   <i class="fas fa-star"></i><i class="fas fa-star"></i>
-                   <i class="fas fa-star"></i><i class="fas fa-star"></i>
-                   <i class="fas fa-star"></i>
-               </div>
-               <h4>$78</h4>
-           </div>
-           <a href="#"><i class="fa-solid fa-cart-plus cart"></i></a>
-       </div>
-
-       <div class="pro">
-           <img src="/src/img (2)/products/f8.jpg" alt="">
-           <div class="des">
-               <span>Adidas</span>
-               <h5>Cartoon Astronaut T-Shirts</h5>
-               <div class="star">
-                   <i class="fas fa-star"></i><i class="fas fa-star"></i>
-                   <i class="fas fa-star"></i><i class="fas fa-star"></i>
-                   <i class="fas fa-star"></i>
-               </div>
-               <h4>$78</h4>
-           </div>
-           <a href="#"><i class="fa-solid fa-cart-plus cart"></i></a>
-       </div>
-
-   </div>
-</section>
-         <!-- New letter [nhận thư mới] -->
-         <section id="newsletter" class="section-p1 section-m1">
-            <div class="newstext">
-                <h4>Đăng Ký Nhận Bản Tin</h4>
-                <p>Nhận Thông Tin Cập Nhật Qua Email Về Cửa Hàng Đồ Mới Nhất Của Chúng Tôi <span>Các Ưu Đãi Hấp Dẫn</span> </p>
-            </div>  
-
-            <div class="form">
-                <input type="text" placeholder="Your Email address">
-                <button class="normal">Đăng Ký</button>
+        <div class="pro">
+          <img src="/src/img (2)/products/f7.jpg" alt="" />
+          <div class="des">
+            <span>Adidas</span>
+            <h5>Cartoon Astronaut T-Shirts</h5>
+            <div class="star">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
             </div>
+            <h4>$78</h4>
+          </div>
+          <a href="#"><i class="fa-solid fa-cart-plus cart"></i></a>
+        </div>
 
-         </section>
-
-         <!-- footer -->
-
-         <footer id="section-p1">
-            <div class="col">
-                <img class="logo" src="/src/img (2)/logo.png" alt="">
-                <h4>Thông Tin Liên Hệ</h4>
-                <p><strong>Địa Chỉ:</strong>Tôn Đức Thắng - Đống Đa - Hà Nội -  Nam</p>
-                <p><strong>Số Điện Thoại:</strong>+911108133 / (+81 945248097)</p>
-                <p><strong>Giờ: </strong>8:30 - 17:30, Mon - Sat</p>
-                <div class="follow">
-                    <h4>Theo Dõi Chúng Tôi</h4>
-                    <div class="icon">
-                        <i class="fab fa-facebook-f"></i>
-                        <i class="fab fa-twitter"></i>
-                        <i class="fab fa-instagram"></i>
-                        <i class="fab fa-pinterest-p"></i>
-                        <i class="fab fa-youtube"></i>
-
-                    </div>
-                </div>
+        <div class="pro">
+          <img src="/src/img (2)/products/f8.jpg" alt="" />
+          <div class="des">
+            <span>Adidas</span>
+            <h5>Cartoon Astronaut T-Shirts</h5>
+            <div class="star">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
             </div>
+            <h4>$78</h4>
+          </div>
+          <a href="#"><i class="fa-solid fa-cart-plus cart"></i></a>
+        </div>
+      </div>
+    </section>
+    <!-- New letter [nhận thư mới] -->
+    <section id="newsletter" class="section-p1 section-m1">
+      <div class="newstext">
+        <h4>Đăng Ký Nhận Bản Tin</h4>
+        <p>
+          Nhận Thông Tin Cập Nhật Qua Email Về Cửa Hàng Đồ Mới Nhất Của Chúng
+          Tôi <span>Các Ưu Đãi Hấp Dẫn</span>
+        </p>
+      </div>
 
-            <div class="col">
-                <h4>Liên Hệ</h4>
-                <a href="#">Về Chúng Tôi</a>
-                <a href="#">Thông Tin Giao Hàng</a>
-                <a href="#">Chính Sách Bảo Mật</a>
-                <a href="#">Điều Khoản & Điều Kiện</a>
-                <a href="#">Liên Hệ Với Chúng Tôi</a>
+      <div class="form">
+        <input type="text" placeholder="Your Email address" />
+        <button class="normal">Đăng Ký</button>
+      </div>
+    </section>
 
-            </div>
+    <!-- footer -->
 
-            <div class="col">
-                <h4>Tài Khoản Về Chúng Tôi</h4>
-                <a href="#">Đăng Nhập</a>
-                <a href="#">Xem Giỏ Hàng</a>
-                <a href="#">Sản Phẩm Yêu Thích</a>
-                <a href="#">Theo Dõi Đơn Hàng Của Bạn</a>
-                <a href="#">Liên Hệ Chúng Tôi</a>
+    <footer id="section-p1">
+      <div class="col">
+        <img class="logo" src="/src/img (2)/logo.png" alt="" />
+        <h4>Thông Tin Liên Hệ</h4>
+        <p><strong>Địa Chỉ:</strong>Tôn Đức Thắng - Đống Đa - Hà Nội - Nam</p>
+        <p><strong>Số Điện Thoại:</strong>+911108133 / (+81 945248097)</p>
+        <p><strong>Giờ: </strong>8:30 - 17:30, Mon - Sat</p>
+        <div class="follow">
+          <h4>Theo Dõi Chúng Tôi</h4>
+          <div class="icon">
+            <i class="fab fa-facebook-f"></i>
+            <i class="fab fa-twitter"></i>
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-pinterest-p"></i>
+            <i class="fab fa-youtube"></i>
+          </div>
+        </div>
+      </div>
 
-            </div>
+      <div class="col">
+        <h4>Liên Hệ</h4>
+        <a href="#">Về Chúng Tôi</a>
+        <a href="#">Thông Tin Giao Hàng</a>
+        <a href="#">Chính Sách Bảo Mật</a>
+        <a href="#">Điều Khoản & Điều Kiện</a>
+        <a href="#">Liên Hệ Với Chúng Tôi</a>
+      </div>
 
-            <div class="col install">
-                <h4>Tải Ứng Dụng</h4>
-                <p>Từ App Store Hoặc Google Play</p>
-                <div class="row">
-                    <img src="/src/img (2)/pay/app.jpg " alt="">
-                    <img src="/src/img (2)/pay/play.jpg " alt="">
-                    <p>Cổng Thanh Toán An Toàn</p>
-                    <img src="/src/img (2)/pay/pay.jpg" alt="">
-                </div>
-            </div>
+      <div class="col">
+        <h4>Tài Khoản Về Chúng Tôi</h4>
+        <a href="#">Đăng Nhập</a>
+        <a href="#">Xem Giỏ Hàng</a>
+        <a href="#">Sản Phẩm Yêu Thích</a>
+        <a href="#">Theo Dõi Đơn Hàng Của Bạn</a>
+        <a href="#">Liên Hệ Chúng Tôi</a>
+      </div>
 
-            <div class="copyright">
-                <p>© 2026, Hoàng Hải, Design </p>
+      <div class="col install">
+        <h4>Tải Ứng Dụng</h4>
+        <p>Từ App Store Hoặc Google Play</p>
+        <div class="row">
+          <img src="/src/img (2)/pay/app.jpg " alt="" />
+          <img src="/src/img (2)/pay/play.jpg " alt="" />
+          <p>Cổng Thanh Toán An Toàn</p>
+          <img src="/src/img (2)/pay/pay.jpg" alt="" />
+        </div>
+      </div>
 
-            </div>
+      <div class="copyright">
+        <p>© 2024, Hoàng Hải, Design</p>
+      </div>
+    </footer>
 
-         </footer>
+    <script>
+      var MainImg = document.getElementById("MainImg");
+      var smallimg = document.getElementsByClassName("small-img");
 
-
-         <script>
-            var MainImg = document.getElementById("MainImg");
-            var smallimg = document.getElementsByClassName("small-img");
-
-            smallimg[0].onclick = function () {
-                MainImg.src = smallimg[0].src;
-            }
-            smallimg[1].onclick = function () {
-                MainImg.src = smallimg[1].src;
-            }
-            smallimg[2].onclick = function () {
-                MainImg.src = smallimg[2].src;
-            }
-            smallimg[3].onclick = function () {
-                MainImg.src = smallimg[3].src;
-            }
-         </script>
-         <script src="/src/script.js"></script>
-</body>
+      smallimg[0].onclick = function () {
+        MainImg.src = smallimg[0].src;
+      };
+      smallimg[1].onclick = function () {
+        MainImg.src = smallimg[1].src;
+      };
+      smallimg[2].onclick = function () {
+        MainImg.src = smallimg[2].src;
+      };
+      smallimg[3].onclick = function () {
+        MainImg.src = smallimg[3].src;
+      };
+    </script>
+    <script src="/src/script.js"></script>
+  </body>
 </html>
